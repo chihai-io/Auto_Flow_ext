@@ -1,0 +1,72 @@
+{
+  "author": {
+    "email": "support@flowcraft.local"
+  },
+  "name": "FlowCraft - Batch Studio on Google Flow",
+  "description": "Automate your creative workflow at scale. Batch generate and auto-download videos and images on Google Flow.",
+  "version": "3.7.4.0",
+  "version_name": "3.7.4",
+  "manifest_version": 3,
+  "action": {
+    "default_title": "FlowCraft - Batch Studio on Google Flow"
+  },
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "assets/index.ts-loader-D8Jn3xTI.js"
+      ],
+      "all_frames": false,
+      "matches": [
+        "*://flow.google.com/*"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "side_panel": {
+    "default_path": "src/ui/side-panel/index.html"
+  },
+  "offline_enabled": true,
+  "host_permissions": [
+    "*://flow.google.com/*",
+    "*://lh3.google.com/*",
+    "*://*.googleusercontent.com/*",
+    "*://*.googlevideo.com/*",
+    "*://flow-content.google/*"
+  ],
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "tabs",
+    "background",
+    "sidePanel",
+    "activeTab",
+    "downloads",
+    "debugger"
+  ],
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "*://flow.google.com/*"
+      ],
+      "resources": [
+        "assets/utils-BG58tivM.js",
+        "assets/workflowResults-BE6F6vGr.js",
+        "assets/imageMentions-DKZMQBTk.js",
+        "assets/api-DAbdUV46.js",
+        "assets/catchUploadFile.ts-DJwIizxX.js",
+        "assets/index.ts-521HX5E-.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ],
+  "icons": {
+    "16": "src/assets/logo.png",
+    "24": "src/assets/logo.png",
+    "32": "src/assets/logo.png",
+    "128": "src/assets/logo.png"
+  }
+}

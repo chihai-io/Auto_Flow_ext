@@ -1,0 +1,3 @@
+đổi toàn bộ logo, màu sắc giao diện, tên thương hiệu tool (tự chọn 1 tên bất kỳ), xóa các link trỏ tới web gốc,web bên ngoài
+làm cho tới khi xong rồi báo cáo, ko hỏi ngang
+backup bản hiện tại dạng .zip
